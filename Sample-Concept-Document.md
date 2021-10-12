@@ -38,10 +38,6 @@ _In this section example on performing the steps to achieve the expected result.
 
 
 
-Reference topic:
-
-
-
 ## Reference
 
 ### Summary
